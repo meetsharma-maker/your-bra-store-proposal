@@ -1,0 +1,590 @@
+{
+ "home": {
+  "url": "/",
+  "d": [
+   {
+    "img": "home-d-0.webp",
+    "path": "/",
+    "pt": null,
+    "hl": null,
+    "t": 2600
+   }
+  ],
+  "m": [
+   {
+    "img": "home-m-0.webp",
+    "path": "/",
+    "pt": null,
+    "hl": null,
+    "t": 2600
+   }
+  ]
+ },
+ "popup": {
+  "url": "/",
+  "d": [
+   {
+    "img": "popup-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "popup-d-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     60,
+     23,
+     1320,
+     855
+    ],
+    "t": 1800
+   },
+   {
+    "img": "popup-d-2.webp",
+    "path": "/",
+    "pt": null,
+    "hl": null,
+    "t": 2200
+   }
+  ],
+  "m": [
+   {
+    "img": "popup-m-0.webp",
+    "path": "/",
+    "pt": [
+     150,
+     297
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "popup-m-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": null,
+    "t": 2600
+   }
+  ]
+ },
+ "sizes": {
+  "url": "/collections/bras?scf=option_band:34&scf=option_band:36&scf=option_cup:DD",
+  "d": [
+   {
+    "img": "sizes-d-0.webp",
+    "path": "/collections/bras",
+    "pt": [
+     233,
+     341
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "sizes-d-1.webp",
+    "path": "/collections/bras?scf=option_band:34",
+    "pt": [
+     85,
+     435
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "sizes-d-2.webp",
+    "path": "/collections/bras?scf=option_band:34&scf=option_band:36",
+    "pt": [
+     86,
+     706
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "sizes-d-3.webp",
+    "path": "/collections/bras?scf=option_band:34&scf=option_band:36&scf=option_cup:DD",
+    "pt": null,
+    "hl": [
+     348,
+     278,
+     89,
+     18
+    ],
+    "t": 2600
+   }
+  ]
+ },
+ "type": {
+  "url": "/collections/bras?scf=option_band:34&scf=option_band:36&scf=option_cup:DD&scf=type|Plunge",
+  "d": [
+   {
+    "img": "type-d-0.webp",
+    "path": "/collections/bras?scf=option_band:34&scf=option_band:36&scf=option_cup:DD",
+    "pt": [
+     183,
+     656
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "type-d-1.webp",
+    "path": "/collections/bras?scf=option_band:34&scf=option_band:36&scf=option_cup:DD&scf=type|Plunge",
+    "pt": null,
+    "hl": [
+     348,
+     278,
+     80,
+     18
+    ],
+    "t": 2600
+   }
+  ]
+ },
+ "collection": {
+  "url": "/collections/shop-all",
+  "d": [
+   {
+    "img": "collection-d-0.webp",
+    "path": "/collections/shop-all",
+    "pt": [
+     85,
+     503
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "collection-d-1.webp",
+    "path": "/collections/shop-all?scf=option_band:36",
+    "pt": null,
+    "hl": [
+     348,
+     163,
+     89,
+     18
+    ],
+    "t": 2600
+   }
+  ]
+ },
+ "sort": {
+  "url": "/collections/bras?sc_sort=name_asc",
+  "d": [
+   {
+    "img": "sort-d-0.webp",
+    "path": "/collections/bras",
+    "pt": [
+     1322,
+     277
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "sort-d-1.webp",
+    "path": "/collections/bras",
+    "pt": [
+     1266,
+     395
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "sort-d-2.webp",
+    "path": "/collections/bras?sc_sort=name_asc",
+    "pt": null,
+    "hl": [
+     1207,
+     260,
+     169,
+     33
+    ],
+    "t": 2600
+   }
+  ]
+ },
+ "brand": {
+  "url": "/search?q=elomi",
+  "d": [
+   {
+    "img": "brand-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "brand-d-1.webp",
+    "path": "/",
+    "pt": [
+     692,
+     65
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "brand-d-2.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     82,
+     41,
+     1222,
+     48
+    ],
+    "t": null
+   },
+   {
+    "img": "brand-d-3.webp",
+    "path": "/search?q=elomi",
+    "pt": null,
+    "hl": null,
+    "t": null
+   }
+  ],
+  "m": [
+   {
+    "img": "brand-m-0.webp",
+    "path": "/",
+    "pt": [
+     150,
+     297
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "brand-m-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     16,
+     14,
+     316,
+     48
+    ],
+    "t": null
+   },
+   {
+    "img": "brand-m-2.webp",
+    "path": "/search?q=elomi",
+    "pt": null,
+    "hl": null,
+    "t": 2800
+   }
+  ]
+ },
+ "style": {
+  "url": "/search?q=GD6093",
+  "d": [
+   {
+    "img": "style-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "style-d-1.webp",
+    "path": "/",
+    "pt": [
+     692,
+     65
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "style-d-2.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     82,
+     41,
+     1222,
+     48
+    ],
+    "t": null
+   },
+   {
+    "img": "style-d-3.webp",
+    "path": "/search?q=GD6093",
+    "pt": null,
+    "hl": null,
+    "t": 2200
+   },
+   {
+    "img": "style-d-4.webp",
+    "path": "/search?q=GD",
+    "pt": null,
+    "hl": [
+     40,
+     30,
+     1360,
+     114
+    ],
+    "t": 2400
+   }
+  ]
+ },
+ "typo": {
+  "url": "/search?q=strapples",
+  "d": [
+   {
+    "img": "typo-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "typo-d-1.webp",
+    "path": "/",
+    "pt": [
+     692,
+     65
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "typo-d-2.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     82,
+     41,
+     1222,
+     48
+    ],
+    "t": null
+   },
+   {
+    "img": "typo-d-3.webp",
+    "path": "/search?q=strapples",
+    "pt": null,
+    "hl": [
+     64,
+     242,
+     1312,
+     18
+    ],
+    "t": 2800
+   }
+  ],
+  "m": [
+   {
+    "img": "typo-m-0.webp",
+    "path": "/",
+    "pt": [
+     150,
+     297
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "typo-m-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     16,
+     14,
+     316,
+     48
+    ],
+    "t": null
+   },
+   {
+    "img": "typo-m-2.webp",
+    "path": "/search?q=strapples",
+    "pt": null,
+    "hl": null,
+    "t": 2800
+   }
+  ]
+ },
+ "labels": {
+  "url": "/collections/shop-all",
+  "d": [
+   {
+    "img": "labels-d-0.webp",
+    "path": "/collections/shop-all",
+    "pt": null,
+    "hl": null,
+    "t": 2400
+   },
+   {
+    "img": "labels-d-1.webp",
+    "path": "/search?q=strapless",
+    "pt": null,
+    "hl": null,
+    "t": 2600
+   }
+  ],
+  "m": [
+   {
+    "img": "labels-m-0.webp",
+    "path": "/collections/shop-all",
+    "pt": null,
+    "hl": null,
+    "t": 2600
+   }
+  ]
+ },
+ "banner": {
+  "url": "/collections/bras",
+  "d": [
+   {
+    "img": "banner-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "banner-d-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     84,
+     130,
+     1257,
+     276
+    ],
+    "t": 2400
+   },
+   {
+    "img": "banner-d-2.webp",
+    "path": "/collections/bras",
+    "pt": null,
+    "hl": [
+     348,
+     36,
+     1028,
+     213
+    ],
+    "t": 2400
+   }
+  ]
+ },
+ "pins": {
+  "url": "/",
+  "d": [
+   {
+    "img": "pins-d-0.webp",
+    "path": "/",
+    "pt": [
+     648,
+     321
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "pins-d-1.webp",
+    "path": "/",
+    "pt": null,
+    "hl": [
+     84,
+     156,
+     1257,
+     1244
+    ],
+    "t": 3000
+   }
+  ]
+ },
+ "quickadd": {
+  "url": "/collections/bras",
+  "d": [
+   {
+    "img": "quickadd-d-0.webp",
+    "path": "/collections/bras",
+    "pt": [
+     542,
+     277
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "quickadd-d-1.webp",
+    "path": "/collections/bras",
+    "pt": null,
+    "hl": null,
+    "t": 3000
+   }
+  ]
+ },
+ "mobile": {
+  "url": "/collections/bras?scf=option_band:34&scf=option_cup:DD",
+  "m": [
+   {
+    "img": "mobile-m-0.webp",
+    "path": "/collections/bras",
+    "pt": [
+     61,
+     216
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "mobile-m-1.webp",
+    "path": "/collections/bras",
+    "pt": [
+     227,
+     387
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "mobile-m-2.webp",
+    "path": "/collections/bras",
+    "pt": [
+     331,
+     423
+    ],
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "mobile-m-3.webp",
+    "path": "/collections/bras",
+    "pt": null,
+    "hl": null,
+    "t": null
+   },
+   {
+    "img": "mobile-m-4.webp",
+    "path": "/collections/bras?scf=option_band:34&scf=option_cup:DD",
+    "pt": null,
+    "hl": null,
+    "t": 2800
+   }
+  ]
+ }
+}
